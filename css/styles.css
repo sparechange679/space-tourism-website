@@ -15,6 +15,7 @@
   --font-display: "Bellefair", "Times New Roman", serif;
   --font-cond: "Barlow Condensed", "Arial Narrow", sans-serif;
   --font-body: "Barlow", "Helvetica Neue", Arial, sans-serif;
+  --font-signature: "Great Vibes", "Snell Roundhand", cursive;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --header-h: 6rem;
 }
@@ -354,6 +355,24 @@ body.loaded [data-reveal] {
   text-transform: uppercase;
   color: rgba(208, 214, 249, 0.45);
   pointer-events: none;
+}
+
+/* signature footer — author's name as a handwritten sign-off */
+.site-footer {
+  position: fixed;
+  right: 1.75rem;
+  bottom: 0.85rem;
+  z-index: 5;
+  pointer-events: none;
+  transform: rotate(-3deg);
+}
+
+.signature {
+  font-family: var(--font-signature);
+  font-size: 2rem;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.85);
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.65);
 }
 
 /* ============================================================
@@ -1065,6 +1084,8 @@ body.loaded [data-reveal] {
   }
 
   .interaction-hint { display: none; }
+
+  .signature { font-size: 1.75rem; }
 }
 
 /* ============================================================
@@ -1217,6 +1238,16 @@ body.loaded [data-reveal] {
   }
 
   .dots { gap: 1.2rem; }
+
+  .site-footer {
+    right: 1rem;
+    bottom: 0.65rem;
+  }
+
+  .signature {
+    font-size: 1.3rem;
+    opacity: 0.5;
+  }
 
   .tech-title { font-size: 2rem; }
 
