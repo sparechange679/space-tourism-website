@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A launch vehicle or carrier rocket is a rocket-propelled vehicle used to carry a payload from Earth&#x27;s surface to space, usually to Earth orbit or beyo">
+  <meta name="theme-color" content="#0b0d17">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500&family=Barlow:wght@400;700&family=Bellefair&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>Launch vehicle — Space tourism</title>
+</head>
+<body class="page-technology" data-section="technology">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="page-transition" aria-hidden="true">
+    <img src="assets/shared/logo.svg" alt="" width="56" height="56">
+  </div>
+  <header class="site-header">
+    <a class="logo" href="index.html" aria-label="Space tourism — home">
+      <img src="assets/shared/logo.svg" alt="" width="48" height="48">
+    </a>
+    <div class="header-line" aria-hidden="true"></div>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu">
+      <svg class="icon-open" xmlns="http://www.w3.org/2000/svg" width="24" height="21" aria-hidden="true"><g fill="#D0D6F9"><path d="M0 0h24v3H0zM0 9h24v3H0zM0 18h24v3H0z"/></g></svg>
+      <svg class="icon-close" xmlns="http://www.w3.org/2000/svg" width="20" height="21" aria-hidden="true"><g fill="#D0D6F9"><path d="M2.575.954l16.97 16.97-2.12 2.122L.455 3.076l2.12-2.122zM.454 17.925L17.424.955l2.122 2.12-16.97 16.97-2.122-2.122z"/></g></svg>
+    </button>
+    <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+      <ul>
+            <li><a href="index.html"><span class="nav-num">00</span>Home</a></li>
+            <li><a href="destination-moon.html"><span class="nav-num">01</span>Destination</a></li>
+            <li><a href="crew-commander.html"><span class="nav-num">02</span>Crew</a></li>
+            <li><a href="technology-vehicle.html" aria-current="page"><span class="nav-num">03</span>Technology</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="container technology-content swap-root">
+      <h1 class="page-title" data-reveal style="--i:0"><span class="num" aria-hidden="true">03</span>Space launch 101</h1>
+      <div class="technology-layout">
+        <div class="tech-numbers panel-swap" role="tablist" aria-label="Technology">
+            <a role="tab" data-tab-index="0" data-swap-link aria-selected="true" tabindex="0" class="tech-num active" href="technology-vehicle.html" aria-label="Launch vehicle">1</a>
+            <a role="tab" data-tab-index="1" data-swap-link aria-selected="false" tabindex="-1" class="tech-num" href="technology-spaceport.html" aria-label="Spaceport">2</a>
+            <a role="tab" data-tab-index="2" data-swap-link aria-selected="false" tabindex="-1" class="tech-num" href="technology-capsule.html" aria-label="Space capsule">3</a>
+        </div>
+        <div class="tech-info panel-swap" id="panelSwap" role="tabpanel" aria-live="polite">
+          <p class="eyebrow" data-reveal style="--i:1">The terminology…</p>
+          <h2 class="tech-title" id="techName" data-reveal style="--i:2">Launch vehicle</h2>
+          <p class="tech-desc" id="techDesc" data-reveal style="--i:3">A launch vehicle or carrier rocket is a rocket-propelled vehicle used to carry a payload from Earth&#x27;s surface to space, usually to Earth orbit or beyond. Our WEB-X carrier rocket is the most powerful in operation. Standing 150 metres tall, it&#x27;s quite an awe-inspiring sight on the launch pad!</p>
+        </div>
+        <div class="tech-media" data-tilt="6" data-reveal style="--i:2">
+          <picture>
+            <source id="techSource" media="(min-width: 601px)" srcset="./assets/technology/image-launch-vehicle-portrait.jpg">
+            <img id="techImg" src="./assets/technology/image-launch-vehicle-landscape.jpg" alt="Launch vehicle" width="515" height="470" draggable="false">
+          </picture>
+        </div>
+      </div>
+      <p class="interaction-hint" aria-hidden="true">← → keys · swipe · hover the image</p>
+    </section>
+  </main>
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
