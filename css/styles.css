@@ -837,6 +837,20 @@ body.loaded [data-reveal] {
   transform: scale(1.08);
 }
 
+/* auto-slideshow play/pause toggle icon states */
+.autoplay-btn .icon-play {
+  display: none;
+  margin-left: 2px; /* optical centre for the triangle */
+}
+
+.autoplay-btn[aria-pressed="false"] .icon-play {
+  display: block;
+}
+
+.autoplay-btn[aria-pressed="false"] .icon-pause {
+  display: none;
+}
+
 .crew-media {
   position: relative;
   align-self: end;

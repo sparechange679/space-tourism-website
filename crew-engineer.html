@@ -54,15 +54,19 @@
             </div>
             <button class="crew-arrow" id="prevBtn" type="button" aria-label="Previous crew member"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
             <button class="crew-arrow" id="nextBtn" type="button" aria-label="Next crew member"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+            <button class="crew-arrow autoplay-btn" id="autoplayBtn" type="button" aria-pressed="true" aria-label="Pause automatic slideshow"><svg class="icon-pause" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1" fill="currentColor"/><rect x="14" y="4" width="4" height="16" rx="1" fill="currentColor"/></svg><svg class="icon-play" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
           </div>
         </div>
         <div class="crew-media" data-tilt="5" data-reveal style="--i:2">
           <img id="crewImg" src="./assets/crew/image-anousheh-ansari.webp" alt="Anousheh Ansari, Flight Engineer" width="600" height="700" draggable="false">
         </div>
       </div>
-      <p class="interaction-hint" aria-hidden="true">← → keys · swipe · crew auto-tours until you take over</p>
+      <p class="interaction-hint" aria-hidden="true">← → keys · swipe · auto-slideshow — pause button below</p>
     </section>
   </main>
+  <footer class="site-footer">
+    <p class="signature"><span class="sr-only">Created by </span>Blessings</p>
+  </footer>
   <script src="js/data.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>

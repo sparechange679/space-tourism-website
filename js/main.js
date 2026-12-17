@@ -447,7 +447,7 @@
         root.classList.remove("is-swapping");
         swapping = false;
         if (opts.focusTab) focusTab(idx);
-        if (opts.manual) stopAutoplay();
+        if (opts.manual) scheduleAutoResume();
         else if (cfg.autoplayMs) startAutoplay();
       }, 290);
     }
@@ -509,11 +509,14 @@
       }, { passive: true });
     }
 
-    /* --- crew autoplay: advances until the user interacts,
-           pauses while hovered/focused, ring sweeps the active dot --- */
+    /* --- crew auto-slideshow: plays on its own on top of the manual
+           controls. Pauses while hovered/focused and for a few seconds
+           after manual navigation, then resumes — unless the visitor
+           presses the pause toggle. Ring sweeps the active dot. --- */
     var autoTimer = null;
-    var autoKilled = false;
-    var autoPaused = false;
+    var resumeTimer = null;
+    var userPaused = false;
+    var AUTO_RESUME_MS = 8000;
 
     function stopAutoplayProgress() {
       tabs.forEach(function (t) {
@@ -523,7 +526,7 @@
     }
 
     function startAutoplay() {
-      if (!cfg.autoplayMs || autoKilled || autoTimer || document.hidden) return;
+      if (!cfg.autoplayMs || userPaused || autoTimer || document.hidden) return;
       var activeTab = tabs[current];
       if (activeTab) {
         activeTab.style.setProperty("--auto-ms", cfg.autoplayMs + "ms");
@@ -536,19 +539,53 @@
     }
 
     function pauseAutoplay() {
-      autoPaused = true;
       if (autoTimer) { clearTimeout(autoTimer); autoTimer = null; }
       stopAutoplayProgress();
     }
 
-    function resumeAutoplay() {
-      autoPaused = false;
-      if (!autoKilled) startAutoplay();
+    function clearAutoResume() {
+      if (resumeTimer) { clearTimeout(resumeTimer); resumeTimer = null; }
     }
 
-    function stopAutoplay() {
-      autoKilled = true;
+    function resumeAutoplay() {
+      clearAutoResume();
+      if (!userPaused) startAutoplay();
+    }
+
+    /* manual navigation takes over briefly, then the tour resumes */
+    function scheduleAutoResume() {
       pauseAutoplay();
+      clearAutoResume();
+      if (userPaused || !cfg.autoplayMs) return;
+      resumeTimer = window.setTimeout(function () {
+        resumeTimer = null;
+        resumeAutoplay();
+      }, AUTO_RESUME_MS);
+    }
+
+    var autoplayBtn = $("#autoplayBtn");
+    function syncAutoplayBtn() {
+      if (!autoplayBtn) return;
+      autoplayBtn.setAttribute("aria-pressed", String(!userPaused));
+      autoplayBtn.setAttribute("aria-label", userPaused ? "Play automatic slideshow" : "Pause automatic slideshow");
+    }
+
+    if (autoplayBtn) {
+      if (!cfg.autoplayMs) {
+        autoplayBtn.style.display = "none"; // reduced-motion: no autoplay to toggle
+      } else {
+        autoplayBtn.addEventListener("click", function () {
+          userPaused = !userPaused;
+          syncAutoplayBtn();
+          if (userPaused) {
+            clearAutoResume();
+            pauseAutoplay();
+          } else {
+            resumeAutoplay();
+          }
+        });
+        syncAutoplayBtn();
+      }
     }
 
     if (cfg.autoplayMs) {
