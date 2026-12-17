@@ -19,11 +19,11 @@
 <canvas id="stars" aria-hidden="true"></canvas>
 <div class="cursor-glow" aria-hidden="true"></div>
 <div class="page-transition" aria-hidden="true">
-    <img src="assets/shared/logo.svg" alt="" width="56" height="56">
+    <img src="assets/shared/logo.svg" alt="Space tourism logo" width="56" height="56">
 </div>
 <header class="site-header">
-    <a class="logo" href="index.html" aria-label="Space tourism - home">
-        <img src="assets/shared/logo.svg" alt="" width="48" height="48">
+    <a class="logo" href="index.html" aria-label="Space tourism home">
+        <img src="assets/shared/logo.svg" alt="Space tourism logo" width="48" height="48">
     </a>
     <div class="header-line" aria-hidden="true"></div>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu">
@@ -50,8 +50,10 @@
 <main id="main">
     <section class="container home-content" aria-labelledby="homeTitle">
         <div class="home-text">
-            <p class="home-eyebrow" data-reveal style="--i:0">So, you want to travel to</p>
-            <h1 class="space-title" id="homeTitle" data-reveal style="--i:1">Space</h1>
+            <h1 class="space-title" id="homeTitle">
+                <span class="home-eyebrow" data-reveal style="--i:0">So, you want to travel to</span>
+                <span data-reveal style="--i:1">Space</span>
+            </h1>
             <p class="home-lead" data-reveal style="--i:2">Let’s face it; if you want to go to space, you might as
                 well genuinely go to outer space and not hover kind of on the edge of it.
                 Well sit back, and relax because we’ll give you a truly out of this world experience!</p>
@@ -61,7 +63,7 @@
     </section>
 </main>
 <footer class="site-footer">
-    <p class="signature"><span class="sr-only">Created by </span>Blessings Kishindo Sabuni</p>
+    <small class="signature"><span class="sr-only">Created by </span><a href="https://3-d-portfolio-omega-topaz.vercel.app/">Blessings Kishindo Sabuni</a></small>
 </footer>
 <script src="js/data.js" defer></script>
 <script src="js/main.js" defer></script>
