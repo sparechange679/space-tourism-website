@@ -1,73 +1,114 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Douglas Gerald Hurley is an American engineer, former Marine Corps pilot and former NASA astronaut. He launched into space for the third time as comma">
-  <meta name="theme-color" content="#0b0d17">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500&family=Barlow:wght@400;700&family=Bellefair&family=Great+Vibes&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
-  <title>Douglas Hurley — Space tourism</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="Douglas Gerald Hurley is an American engineer, former Marine Corps pilot and former NASA astronaut. He launched into space for the third time as comma">
+    <meta name="theme-color" content="#0b0d17">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500&family=Barlow:wght@400;700&family=Bellefair&family=Great+Vibes&display=swap"
+          rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Douglas Hurley - Space tourism</title>
 </head>
 <body class="page-crew" data-section="crew">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <canvas id="stars" aria-hidden="true"></canvas>
-  <div class="cursor-glow" aria-hidden="true"></div>
-  <div class="page-transition" aria-hidden="true">
+<a class="skip-link" href="#main">Skip to content</a>
+<canvas id="stars" aria-hidden="true"></canvas>
+<div class="cursor-glow" aria-hidden="true"></div>
+<div class="page-transition" aria-hidden="true">
     <img src="assets/shared/logo.svg" alt="" width="56" height="56">
-  </div>
-  <header class="site-header">
-    <a class="logo" href="index.html" aria-label="Space tourism — home">
-      <img src="assets/shared/logo.svg" alt="" width="48" height="48">
+</div>
+<header class="site-header">
+    <a class="logo" href="index.html" aria-label="Space tourism - home">
+        <img src="assets/shared/logo.svg" alt="" width="48" height="48">
     </a>
     <div class="header-line" aria-hidden="true"></div>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu">
-      <svg class="icon-open" xmlns="http://www.w3.org/2000/svg" width="24" height="21" aria-hidden="true"><g fill="#D0D6F9"><path d="M0 0h24v3H0zM0 9h24v3H0zM0 18h24v3H0z"/></g></svg>
-      <svg class="icon-close" xmlns="http://www.w3.org/2000/svg" width="20" height="21" aria-hidden="true"><g fill="#D0D6F9"><path d="M2.575.954l16.97 16.97-2.12 2.122L.455 3.076l2.12-2.122zM.454 17.925L17.424.955l2.122 2.12-16.97 16.97-2.122-2.122z"/></g></svg>
+        <svg class="icon-open" xmlns="http://www.w3.org/2000/svg" width="24" height="21" aria-hidden="true">
+            <g fill="#D0D6F9">
+                <path d="M0 0h24v3H0zM0 9h24v3H0zM0 18h24v3H0z"/>
+            </g>
+        </svg>
+        <svg class="icon-close" xmlns="http://www.w3.org/2000/svg" width="20" height="21" aria-hidden="true">
+            <g fill="#D0D6F9">
+                <path d="M2.575.954l16.97 16.97-2.12 2.122L.455 3.076l2.12-2.122zM.454 17.925L17.424.955l2.122 2.12-16.97 16.97-2.122-2.122z"/>
+            </g>
+        </svg>
     </button>
     <nav class="primary-nav" id="primaryNav" aria-label="Primary">
-      <ul>
+        <ul>
             <li><a href="index.html"><span class="nav-num">00</span>Home</a></li>
             <li><a href="destination-moon.html"><span class="nav-num">01</span>Destination</a></li>
             <li><a href="crew-commander.html" aria-current="page"><span class="nav-num">02</span>Crew</a></li>
             <li><a href="technology-vehicle.html"><span class="nav-num">03</span>Technology</a></li>
-      </ul>
+        </ul>
     </nav>
-  </header>
-  <main id="main">
+</header>
+<main id="main">
     <section class="container crew-content swap-root">
-      <h1 class="page-title" data-reveal style="--i:0"><span class="num" aria-hidden="true">02</span>Meet your crew</h1>
-      <div class="crew-layout">
-        <div class="crew-info panel-swap" id="panelSwap" role="tabpanel" aria-live="polite">
-          <p class="crew-role" id="crewRole" data-reveal style="--i:1">Commander</p>
-          <h2 class="crew-name" id="crewName" data-reveal style="--i:2">Douglas Hurley</h2>
-          <p class="crew-bio" id="crewBio" data-reveal style="--i:3">Douglas Gerald Hurley is an American engineer, former Marine Corps pilot and former NASA astronaut. He launched into space for the third time as commander of Crew Dragon Demo-2.</p>
-          <div class="crew-controls" data-reveal style="--i:4">
-            <div class="dots" role="tablist" aria-label="Crew members">
-            <a role="tab" data-tab-index="0" data-swap-link aria-selected="true" tabindex="0" class="dot active" href="crew-commander.html" aria-label="Douglas Hurley, Commander"></a>
-            <a role="tab" data-tab-index="1" data-swap-link aria-selected="false" tabindex="-1" class="dot" href="crew-specialist.html" aria-label="Mark Shuttleworth, Mission Specialist"></a>
-            <a role="tab" data-tab-index="2" data-swap-link aria-selected="false" tabindex="-1" class="dot" href="crew-pilot.html" aria-label="Victor Glover, Pilot"></a>
-            <a role="tab" data-tab-index="3" data-swap-link aria-selected="false" tabindex="-1" class="dot" href="crew-engineer.html" aria-label="Anousheh Ansari, Flight Engineer"></a>
+        <h1 class="page-title" data-reveal style="--i:0"><span class="num" aria-hidden="true">02</span>Meet your crew
+        </h1>
+        <div class="crew-layout">
+            <div class="crew-info panel-swap" id="panelSwap" role="tabpanel" aria-live="polite">
+                <p class="crew-role" id="crewRole" data-reveal style="--i:1">Commander</p>
+                <h2 class="crew-name" id="crewName" data-reveal style="--i:2">Douglas Hurley</h2>
+                <p class="crew-bio" id="crewBio" data-reveal style="--i:3">Douglas Gerald Hurley is an American
+                    engineer, former Marine Corps pilot and former NASA astronaut. He launched into space for the third
+                    time as commander of Crew Dragon Demo-2.</p>
+                <div class="crew-controls" data-reveal style="--i:4">
+                    <div class="dots" role="tablist" aria-label="Crew members">
+                        <a role="tab" data-tab-index="0" data-swap-link aria-selected="true" tabindex="0"
+                           class="dot active" href="crew-commander.html" aria-label="Douglas Hurley, Commander"></a>
+                        <a role="tab" data-tab-index="1" data-swap-link aria-selected="false" tabindex="-1" class="dot"
+                           href="crew-specialist.html" aria-label="Mark Shuttleworth, Mission Specialist"></a>
+                        <a role="tab" data-tab-index="2" data-swap-link aria-selected="false" tabindex="-1" class="dot"
+                           href="crew-pilot.html" aria-label="Victor Glover, Pilot"></a>
+                        <a role="tab" data-tab-index="3" data-swap-link aria-selected="false" tabindex="-1" class="dot"
+                           href="crew-engineer.html" aria-label="Anousheh Ansari, Flight Engineer"></a>
+                    </div>
+                    <button class="crew-arrow" id="prevBtn" type="button" aria-label="Previous crew member">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                             aria-hidden="true">
+                            <path d="M15 18l-6-6 6-6"/>
+                        </svg>
+                    </button>
+                    <button class="crew-arrow" id="nextBtn" type="button" aria-label="Next crew member">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                             aria-hidden="true">
+                            <path d="M9 18l6-6-6-6"/>
+                        </svg>
+                    </button>
+                    <button class="crew-arrow autoplay-btn" id="autoplayBtn" type="button" aria-pressed="true"
+                            aria-label="Pause automatic slideshow">
+                        <svg class="icon-pause" xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                             viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="6" y="4" width="4" height="16" rx="1" fill="currentColor"/>
+                            <rect x="14" y="4" width="4" height="16" rx="1" fill="currentColor"/>
+                        </svg>
+                        <svg class="icon-play" xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                             viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M8 5v14l11-7z" fill="currentColor"/>
+                        </svg>
+                    </button>
+                </div>
             </div>
-            <button class="crew-arrow" id="prevBtn" type="button" aria-label="Previous crew member"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
-            <button class="crew-arrow" id="nextBtn" type="button" aria-label="Next crew member"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
-            <button class="crew-arrow autoplay-btn" id="autoplayBtn" type="button" aria-pressed="true" aria-label="Pause automatic slideshow"><svg class="icon-pause" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1" fill="currentColor"/><rect x="14" y="4" width="4" height="16" rx="1" fill="currentColor"/></svg><svg class="icon-play" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
-          </div>
+            <div class="crew-media" data-tilt="5" data-reveal style="--i:2">
+                <img id="crewImg" src="./assets/crew/image-douglas-hurley.webp" alt="Douglas Hurley, Commander"
+                     width="600" height="700" draggable="false">
+            </div>
         </div>
-        <div class="crew-media" data-tilt="5" data-reveal style="--i:2">
-          <img id="crewImg" src="./assets/crew/image-douglas-hurley.webp" alt="Douglas Hurley, Commander" width="600" height="700" draggable="false">
-        </div>
-      </div>
-      <p class="interaction-hint" aria-hidden="true">← → keys · swipe · auto-slideshow — pause button below</p>
+        <p class="interaction-hint" aria-hidden="true">← → keys · swipe · auto-slideshow - pause button below</p>
     </section>
-  </main>
-  <footer class="site-footer">
-    <p class="signature"><span class="sr-only">Created by </span>Blessings</p>
-  </footer>
-  <script src="js/data.js" defer></script>
-  <script src="js/main.js" defer></script>
+</main>
+<footer class="site-footer">
+    <p class="signature"><span class="sr-only">Created by </span>Blessings Kishindo Sabuni</p>
+</footer>
+<script src="js/data.js" defer></script>
+<script src="js/main.js" defer></script>
 </body>
 </html>

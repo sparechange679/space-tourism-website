@@ -1,91 +1,112 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="See our planet as you’ve never seen it before. A perfect relaxing trip away to help regain perspective and come back refreshed. While you’re there, ta">
-  <meta name="theme-color" content="#0b0d17">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500&family=Barlow:wght@400;700&family=Bellefair&family=Great+Vibes&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
-  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
-  <title>Moon — Space tourism</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="See our planet as you’ve never seen it before. A perfect relaxing trip away to help regain perspective and come back refreshed. While you’re there, ta">
+    <meta name="theme-color" content="#0b0d17">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500&family=Barlow:wght@400;700&family=Bellefair&family=Great+Vibes&display=swap"
+          rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}
+    </script>
+    <title>Moon - Space tourism</title>
 </head>
 <body class="page-destination" data-section="destination">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <canvas id="stars" aria-hidden="true"></canvas>
-  <div class="cursor-glow" aria-hidden="true"></div>
-  <div class="page-transition" aria-hidden="true">
+<a class="skip-link" href="#main">Skip to content</a>
+<canvas id="stars" aria-hidden="true"></canvas>
+<div class="cursor-glow" aria-hidden="true"></div>
+<div class="page-transition" aria-hidden="true">
     <img src="assets/shared/logo.svg" alt="" width="56" height="56">
-  </div>
-  <header class="site-header">
-    <a class="logo" href="index.html" aria-label="Space tourism — home">
-      <img src="assets/shared/logo.svg" alt="" width="48" height="48">
+</div>
+<header class="site-header">
+    <a class="logo" href="index.html" aria-label="Space tourism - home">
+        <img src="assets/shared/logo.svg" alt="" width="48" height="48">
     </a>
     <div class="header-line" aria-hidden="true"></div>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu">
-      <svg class="icon-open" xmlns="http://www.w3.org/2000/svg" width="24" height="21" aria-hidden="true"><g fill="#D0D6F9"><path d="M0 0h24v3H0zM0 9h24v3H0zM0 18h24v3H0z"/></g></svg>
-      <svg class="icon-close" xmlns="http://www.w3.org/2000/svg" width="20" height="21" aria-hidden="true"><g fill="#D0D6F9"><path d="M2.575.954l16.97 16.97-2.12 2.122L.455 3.076l2.12-2.122zM.454 17.925L17.424.955l2.122 2.12-16.97 16.97-2.122-2.122z"/></g></svg>
+        <svg class="icon-open" xmlns="http://www.w3.org/2000/svg" width="24" height="21" aria-hidden="true">
+            <g fill="#D0D6F9">
+                <path d="M0 0h24v3H0zM0 9h24v3H0zM0 18h24v3H0z"/>
+            </g>
+        </svg>
+        <svg class="icon-close" xmlns="http://www.w3.org/2000/svg" width="20" height="21" aria-hidden="true">
+            <g fill="#D0D6F9">
+                <path d="M2.575.954l16.97 16.97-2.12 2.122L.455 3.076l2.12-2.122zM.454 17.925L17.424.955l2.122 2.12-16.97 16.97-2.122-2.122z"/>
+            </g>
+        </svg>
     </button>
     <nav class="primary-nav" id="primaryNav" aria-label="Primary">
-      <ul>
+        <ul>
             <li><a href="index.html"><span class="nav-num">00</span>Home</a></li>
             <li><a href="destination-moon.html" aria-current="page"><span class="nav-num">01</span>Destination</a></li>
             <li><a href="crew-commander.html"><span class="nav-num">02</span>Crew</a></li>
             <li><a href="technology-vehicle.html"><span class="nav-num">03</span>Technology</a></li>
-      </ul>
+        </ul>
     </nav>
-  </header>
-  <main id="main">
+</header>
+<main id="main">
     <section class="container destination-content swap-root">
-      <h1 class="page-title" data-reveal style="--i:0"><span class="num" aria-hidden="true">01</span>Pick your destination</h1>
-      <div class="destination-layout">
-        <div class="planet-zone" data-reveal style="--i:1">
-          <div class="planet-stage" id="planetStage" role="img" aria-label="Planet Moon — drag to tilt, or switch to the 3D view">
-            <div class="planet-tilt" id="planetTilt">
-              <div class="planet-float">
-                <img id="planetImg" src="./assets/destination/image-moon.webp" alt="Moon" width="445" height="445" draggable="false">
-                <div class="planet-shade" aria-hidden="true"></div>
-              </div>
+        <h1 class="page-title" data-reveal style="--i:0"><span class="num" aria-hidden="true">01</span>Pick your
+            destination</h1>
+        <div class="destination-layout">
+            <div class="planet-zone" data-reveal style="--i:1">
+                <div class="planet-stage" id="planetStage" role="img"
+                     aria-label="Planet Moon - drag to tilt, or switch to the 3D view">
+                    <div class="planet-tilt" id="planetTilt">
+                        <div class="planet-float">
+                            <img id="planetImg" src="./assets/destination/image-moon.webp" alt="Moon" width="445"
+                                 height="445" draggable="false">
+                            <div class="planet-shade" aria-hidden="true"></div>
+                        </div>
+                    </div>
+                    <div class="planet-3d" id="planet3dWrap" hidden>
+                        <canvas id="planetCanvas" aria-label="Interactive 3D model of Moon. Drag to spin it."></canvas>
+                    </div>
+                </div>
+                <div class="planet-shadow" aria-hidden="true"></div>
+                <button class="planet-mode-btn" id="planetModeBtn" type="button">View in 3D</button>
+                <p class="planet-hint" id="planetHint">Drag the planet to spin it</p>
             </div>
-            <div class="planet-3d" id="planet3dWrap" hidden>
-              <canvas id="planetCanvas" aria-label="Interactive 3D model of Moon. Drag to spin it."></canvas>
+            <div class="destination-info panel-swap" id="destPanel" role="tabpanel" aria-labelledby="tab-moon"
+                 aria-live="polite">
+                <div class="tabs" role="tablist" aria-label="Destinations">
+                    <a role="tab" id="tab-moon" data-tab-index="0" data-swap-link aria-selected="true"
+                       aria-controls="destPanel" tabindex="0" href="destination-moon.html" class="tab active">Moon</a>
+                    <a role="tab" id="tab-mars" data-tab-index="1" data-swap-link aria-selected="false"
+                       aria-controls="destPanel" tabindex="-1" href="destination-mars.html" class="tab">Mars</a>
+                    <a role="tab" id="tab-europa" data-tab-index="2" data-swap-link aria-selected="false"
+                       aria-controls="destPanel" tabindex="-1" href="destination-europa.html" class="tab">Europa</a>
+                    <a role="tab" id="tab-titan" data-tab-index="3" data-swap-link aria-selected="false"
+                       aria-controls="destPanel" tabindex="-1" href="destination-titan.html" class="tab">Titan</a>
+                </div>
+                <h2 class="destination-name" id="destName">Moon</h2>
+                <p class="destination-desc" id="destDesc">See our planet as you’ve never seen it before. A perfect
+                    relaxing trip away to help regain perspective and come back refreshed. While you’re there, take in
+                    some history by visiting the Luna 2 and Apollo 11 landing sites.</p>
+                <dl class="destination-stats">
+                    <div>
+                        <dt>Avg. distance</dt>
+                        <dd id="destDistance">384,400 km</dd>
+                    </div>
+                    <div>
+                        <dt>Est. travel time</dt>
+                        <dd id="destTravel">3 days</dd>
+                    </div>
+                </dl>
             </div>
-          </div>
-          <div class="planet-shadow" aria-hidden="true"></div>
-          <button class="planet-mode-btn" id="planetModeBtn" type="button">View in 3D</button>
-          <p class="planet-hint" id="planetHint">Drag the planet to spin it</p>
         </div>
-        <div class="destination-info panel-swap" id="destPanel" role="tabpanel" aria-labelledby="tab-moon" aria-live="polite">
-          <div class="tabs" role="tablist" aria-label="Destinations">
-            <a role="tab" id="tab-moon" data-tab-index="0" data-swap-link aria-selected="true" aria-controls="destPanel" tabindex="0" href="destination-moon.html" class="tab active">Moon</a>
-            <a role="tab" id="tab-mars" data-tab-index="1" data-swap-link aria-selected="false" aria-controls="destPanel" tabindex="-1" href="destination-mars.html" class="tab">Mars</a>
-            <a role="tab" id="tab-europa" data-tab-index="2" data-swap-link aria-selected="false" aria-controls="destPanel" tabindex="-1" href="destination-europa.html" class="tab">Europa</a>
-            <a role="tab" id="tab-titan" data-tab-index="3" data-swap-link aria-selected="false" aria-controls="destPanel" tabindex="-1" href="destination-titan.html" class="tab">Titan</a>
-          </div>
-          <h2 class="destination-name" id="destName">Moon</h2>
-          <p class="destination-desc" id="destDesc">See our planet as you’ve never seen it before. A perfect relaxing trip away to help regain perspective and come back refreshed. While you’re there, take in some history by visiting the Luna 2 and Apollo 11 landing sites.</p>
-          <dl class="destination-stats">
-            <div>
-              <dt>Avg. distance</dt>
-              <dd id="destDistance">384,400 km</dd>
-            </div>
-            <div>
-              <dt>Est. travel time</dt>
-              <dd id="destTravel">3 days</dd>
-            </div>
-          </dl>
-        </div>
-      </div>
-      <p class="interaction-hint" aria-hidden="true">← → keys · swipe · drag planet</p>
+        <p class="interaction-hint" aria-hidden="true">← → keys · swipe · drag planet</p>
     </section>
-  </main>
-  <footer class="site-footer">
-    <p class="signature"><span class="sr-only">Created by </span>Blessings</p>
-  </footer>
-  <script src="js/data.js" defer></script>
-  <script src="js/main.js" defer></script>
+</main>
+<footer class="site-footer">
+    <p class="signature"><span class="sr-only">Created by </span>Blessings Kishindo Sabuni</p>
+</footer>
+<script src="js/data.js" defer></script>
+<script src="js/main.js" defer></script>
 </body>
 </html>
