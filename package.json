@@ -10,8 +10,5 @@
     "type": "git",
     "url": "https://github.com/sparechange679/space-tourism-website.git"
   },
-  "private": true,
-  "dependencies": {
-    "three": "^0.187.0"
-  }
+  "private": true
 }
