@@ -34,8 +34,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Source code](https://github.com/sparechange679/space-tourism-website.git)
+- Live Site URL: [Live preview](https://space-tourism-website-bks.netlify.app/)
 
 ### Running locally
 
@@ -131,9 +131,8 @@ All design decisions, content and final review remain mine; the `data.json` cont
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
+- Website - [Blessings Kishindo Sabuni](https://space-tourism-website-bks.netlify.app/)
+- Frontend Mentor - [@sparechange679](https://www.frontendmentor.io/profile/sparechange679)
 
 ## Acknowledgments
 
