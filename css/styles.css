@@ -853,6 +853,9 @@ body.loaded [data-reveal] {
   object-position: bottom right;
   user-select: none;
   -webkit-user-drag: none;
+  /* dissolve the bottom of the portrait into the background, like the prototype */
+  -webkit-mask-image: linear-gradient(to bottom, black 72%, transparent 99%);
+  mask-image: linear-gradient(to bottom, black 72%, transparent 99%);
 }
 
 /* ============================================================
