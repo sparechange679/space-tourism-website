@@ -895,8 +895,25 @@ body.loaded [data-reveal] {
     position: relative;
     align-self: end;
     justify-self: end;
-    transform-style: preserve-3d;
-    will-change: transform;
+    /* NOTE: no transform-style/will-change here — the tilt transform carries
+       its own perspective(), and preserve-3d + will-change on this wrapper
+       made some browsers drop the img's bottom mask while transformed. */
+}
+
+/* bottom fade overlay: guarantees the dissolve even if the mask is dropped
+   during the hover tilt in some browsers */
+.crew-media::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 38%;
+    pointer-events: none;
+    background: linear-gradient(to bottom, rgba(11, 13, 23, 0), rgba(11, 13, 23, 0.78) 94%);
+    /* feather the overlay's side edges so no rectangle shows on lighter backgrounds */
+    -webkit-mask-image: linear-gradient(to right, transparent, black 22%, black 78%, transparent);
+    mask-image: linear-gradient(to right, transparent, black 22%, black 78%, transparent);
 }
 
 .crew-media img {
